@@ -8,12 +8,14 @@ Part A reports the scheduler’s wait reason and labels the workspace independen
 
 ## Screenshots
 
-Invented tasks only. The panel shows two helpers waiting for Desktops. The helper page shows the workspace and wait. The queued brief body is part of the next change, not this one.
+Invented tasks only, from the review fixes tested with 18.6.5. The researcher is working while the writer waits for a free Desktop. Both use their own copies. The queued brief is a separate change.
 
 | View | 390 px | 1280 px |
 | --- | --- | --- |
 | All helpers | [Panel, 390 px](panel-390.png) | [Panel, 1280 px](panel-1280.png) |
 | Helper page | [Helper, 390 px](helper-390.png) | [Helper, 1280 px](helper-1280.png) |
+
+The results and compatibility notes below describe the **original** submission at `5e90fc6c`, before the review fixes shown above. See [PR #346](https://github.com/TensorQuay/tensorquay-agent/pull/346) for the review discussion.
 
 ## Before the fix
 
